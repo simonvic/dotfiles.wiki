@@ -2,7 +2,7 @@ Welcome to simonvic dotfiles wiki!
 
 * [Installation and Configuration](https://github.com/simonvic/dotfiles/wiki/Installation-and-Configuration)
   * [Requirements](https://github.com/simonvic/dotfiles/wiki/Installation-and-Configuration#requirements)
-  * [Theme and Fonts](https://github.com/simonvic/dotfiles/wiki/Installation-and-Configuration#gtk-theme-and-fonts)
+  * [Theme and Fonts](https://github.com/simonvic/dotfiles/wiki/Installation-and-Configuration#gtk-theme-icons-theme-and-fonts)
   * [i3 (window manager)](https://github.com/simonvic/dotfiles/wiki/Installation-and-Configuration#i3)
   * [Dunst (notification daemon)](https://github.com/simonvic/dotfiles/wiki/Installation-and-Configuration#dunst)
   * [Polybar](https://github.com/simonvic/dotfiles/wiki/Installation-and-Configuration#polybar)
