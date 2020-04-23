@@ -24,8 +24,23 @@ $ cd picom-tryone-git
 $ makepkg -si
 ```
 
-## GTK Theme and Fonts
-todo
+## GTK Theme, Icons theme and Fonts
+1. Assuming you've followed the [Requirements](#requirements) guide above, you should already have `git` installed; you can now install the GTK theme , the icons theme and the fonts
+```shell_session
+$ git clone https://aur.archlinux.org/vimix-gtk-themes-git.git
+$ cd vimix-gtk-themes-git
+$ makepkg -si
+
+$ git clone https://aur.archlinux.org/vimix-icon-theme.git
+$ cd vimix-icon-theme
+$ makepkg -si
+
+$ git clone https://aur.archlinux.org/packages/otf-work-sans/
+$ cd otf-work-sans
+$ makepkg -si
+
+$ pacman -S ttf-lato
+```
 
 ## i3
 todo
