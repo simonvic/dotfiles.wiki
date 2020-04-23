@@ -55,13 +55,20 @@ $ pacman -S ttf-lato
 
 ## i3
 #### Installation
-1. Be sure to have the package `i3-gaps` which is a fork of the original `i3wm` that allows to have gaps between windows and all the requirements listed above
+1. Be sure to have the package `i3-gaps` which is a fork of the original `i3wm` that allows to have gaps between windows and all the requirements listed above in [Requirements](#requirements)
+
+2. Copy all scripts of this repository to the folder `~/.config/i3/scripts`
+It's very likely you don't have that folder, in that case:
 ```shell-session
-$ pacman -S i3-gaps
+$ mkdir ~/.config/i3/scripts
 ```
-2. Now replace the config file found in this repository with the one located in ~/.config/i3 and procede with configuration
+3. Make sure to give permission to all scripts otherwise you wouldn't be able to execute them
+```shell-session
+$ chmod +x ~/.config/i3/scripts/*
+```
+4. Now replace the config file found in this repository with the one located in `~/.config/i3` and procede with configuration below
 #### Configuration
-todo
+Most of the things you need to know are very well explained on the [official i3 wiki](https://i3wm.org/).
 
 ## i3lock-color
 #### Installation
