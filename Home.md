@@ -1,6 +1,6 @@
 Welcome to simonvic dotfiles wiki!
 
-* [Installation and Configuration](https://github.com/simonvic/dotfiles/wiki/https://github.com/simonvic/dotfiles/wiki/Installation-and-Configuration)
+* [Installation and Configuration](https://github.com/simonvic/dotfiles/wiki/Installation-and-Configuration)
   * [Requirements](https://github.com/simonvic/dotfiles/wiki/Installation-and-Configuration#requirements)
   * [i3 (window manager)](https://github.com/simonvic/dotfiles/wiki/Installation-and-Configuration#i3)
   * [Dunst (notification daemon)](https://github.com/simonvic/dotfiles/wiki/Installation-and-Configuration#dunst)
