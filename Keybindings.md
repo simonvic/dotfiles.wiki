@@ -84,6 +84,7 @@
 
 ### Other
 
-|   Command   | Main<br>Modifier | Ctrl | Shift | Key |
+|   Command   | Main<br>Modifier | Ctrl | Shift | Key / Media Key |
 |:-----------:|:----------------:|:----:|:-----:|:---:|
-| Lock screen |         •        |      |       |  l  |
+| Lock the session |         •        |      |       |  l  |
+| Open gnome calculator |                  |      |       |  XF86Calculator  |
