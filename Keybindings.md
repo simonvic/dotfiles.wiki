@@ -1,18 +1,50 @@
 # Keybindings
 
+### Polybar
+
+|      Command      | Main <br>Modifier | Ctrl | Shift | Key |
+|:-----------------:|:-----------------:|:----:|:-----:|:---:|
+|  Toggle first bar |         •         |      |       |  p  |
+| Toggle second bar |         •         |      |   •   |  p  |
+|  Toggle third bar |         •         |   •  |       |  p  |
+|    Toggle tray    |         •         |      |       |  o  |
+|      Hide all     |         •         |   •  |   •   |  p  |
+
+
+### Rofi
+
+|        Command       | Main <br>Modifier | Ctrl | Shift | Key |
+|:--------------------:|:-----------------:|:----:|:-----:|:---:|
+|    Run application   |         •         |      |       |  a  |
+|  Run any executable  |         •         |   •  |       |  a  |
+| Switch active window |         •         |      |       | TAB |
+
+
+### Headphone/speaker volume
+
+|       Command      | Ctrl | Shift |       Media Key      |
+|:------------------:|:----:|:-----:|:--------------------:|
+|  Raise volume by 1 |      |       | XF86AudioRaiseVolume |
+| Raise volume by 10 |      |   •   | XF86AudioRaiseVolume |
+|  Lower volume by 1 |      |       | XF86AudioLowerVolume |
+| Lower volume by 10 |      |   •   | XF86AudioLowerVolume |
+|     Toggle mute    |      |       |     XF86AudioMute    |
+
+
+### Microphone volume
+
+|       Command      | Ctrl | Shift |       Media Key      |
+|:------------------:|:----:|:-----:|:--------------------:|
+|  Raise volume by 1 |   •  |       | XF86AudioRaiseVolume |
+| Raise volume by 10 |   •  |   •   | XF86AudioRaiseVolume |
+|  Lower volume by 1 |   •  |       | XF86AudioLowerVolume |
+| Lower volume by 10 |   •  |   •   | XF86AudioLowerVolume |
+|     Toggle mute    |   •  |       |     XF86AudioMute    |
+
 * i3
 	* [Default i3 keys](https://i3wm.org/docs/userguide.html#_default_keybindings)
 * Lock the screen : *mod* + **l**
-* Polybar
-	* Toggle first bar : *mod* + **p**
-	* Toggle second bar : *mod* + ****Shift*** + **p**
-	* Toggle third bar : *mod* + ***Ctrl*** + **p**
-	* Hide all bar : *mod* + ***Shift*** + ***Ctrl*** + **p**
-	* Toggle try icons : *mod* + **o**
-* Rofi (application launcher)
-	* Search and run application : *mod* + a
-	* Switch through active windows : *mod* + Tab
-	* Search and run any executable : *mod* + ***Ctrl*** + a
+
 * Volume
 	* Headphone/Speaker
 		* Raise volume by 1 : **XF86AudioRaiseVolume**
@@ -44,3 +76,4 @@
 	* Stop music : ***XF86AudioStop***
 	* Next song : ***XF86AudioNext***
 	* Previus song : ***XF86AudioPrev***
+
