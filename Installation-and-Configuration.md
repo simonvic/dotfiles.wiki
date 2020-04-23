@@ -24,6 +24,9 @@ $ cd picom-tryone-git
 $ makepkg -si
 ```
 
+## GTK Theme and Fonts
+todo
+
 ## i3
 todo
 
