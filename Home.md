@@ -1,13 +1,23 @@
 Welcome to simonvic dotfiles wiki!
 
 * [Installation](https://github.com/simonvic/dotfiles/wiki/Installation)
-  * i3 (window manager)
-  * Dunst (notification daemon)
-  * Polybar
-  * Rofi (application launcher)
-  * Picom (compositor)
-  * Troubleshoot
-* Keybindings
+  * [Requirements](https://github.com/simonvic/dotfiles/wiki/Installation-and-Configuration#requirements)
+  * [i3 (window manager)](https://github.com/simonvic/dotfiles/wiki/Installation-and-Configuration#i3)
+  * [Dunst (notification daemon)](https://github.com/simonvic/dotfiles/wiki/Installation-and-Configuration#dunst)
+  * [Polybar](https://github.com/simonvic/dotfiles/wiki/Installation-and-Configuration#polybar)
+  * [Rofi (application launcher)](https://github.com/simonvic/dotfiles/wiki/Installation-and-Configuration#rofi)
+  * [Picom (compositor)](https://github.com/simonvic/dotfiles/wiki/Installation-and-Configuration#rofi)
+  * [Troubleshoot](https://github.com/simonvic/dotfiles/wiki/Installation-and-Configuration#rofi)
+* [Keybindings](https://github.com/simonvic/dotfiles/wiki/Keybindings)
+  * [Polybar](https://github.com/simonvic/dotfiles/wiki/Keybindings#polybar)
+  * [Rofi](https://github.com/simonvic/dotfiles/wiki/Keybindings#rofi)
+  * [Headphone/speaker volume](https://github.com/simonvic/dotfiles/wiki/Keybindings#headphonespeaker-volume)
+  * [Microphone volume](https://github.com/simonvic/dotfiles/wiki/Keybindings#microphone-volume)
+  * [Brightness](https://github.com/simonvic/dotfiles/wiki/Keybindings#brightness)
+  * [Redshift](https://github.com/simonvic/dotfiles/wiki/Keybindings#redshift)
+  * [Music](https://github.com/simonvic/dotfiles/wiki/Keybindings#music)
+  * [Notifications](https://github.com/simonvic/dotfiles/wiki/Keybindings#other)
+  * [Other]()
 * Scripts
   * i3
     * Brightness and Redshift manager (brightness.sh)
