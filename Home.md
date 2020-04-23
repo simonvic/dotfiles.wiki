@@ -1,6 +1,6 @@
 Welcome to simonvic dotfiles wiki!
 
-* Installation
+* [Installation](https://github.com/simonvic/dotfiles/wiki/Installation)
   * i3 (window manager)
   * Dunst (notification daemon)
   * Polybar
