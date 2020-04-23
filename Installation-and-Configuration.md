@@ -5,9 +5,16 @@ Using your favorite package manager (i.e. ArchLinux pacman) do the following:
 ```shell_session
 $ pacman -Syu
 ```
-2. Install `i3-gaps` (window manager), `i3lock-color` (lockscreen), `dunst` (notificatio daemon), `rofi` (application launcher)
+2. Install the following:
+  - `i3-gaps` (window manager)
+  - `i3lock-color` (lockscreen)
+  - `dunst` (notificatio daemon)
+  - `rofi` (application launcher)
+  - `xss-lock` (automatic lockscreen, screensaver and suspend)
+  - `feh` (used to change background)
+  - `numlockx` (to toggle the numlock on startup)
 ```shell_session
-$ pacman -S i3-gaps i3lock-color dunst rofi
+$ pacman -S i3-gaps i3lock-color dunst rofi xss-lock feh numlockx
 ```
 3. Some packages are not in the official repository, so in order to install do the following. Install `git` to be able to download the packages
 ```shell_session
@@ -39,16 +46,41 @@ $ git clone https://aur.archlinux.org/packages/otf-work-sans/
 $ cd otf-work-sans
 $ makepkg -si
 
+$ git clone https://aur.archlinux.org/nerd-fonts-iosevka.git
+$ cd nerd-fonts-iosevka
+$ makepkg -si
+
 $ pacman -S ttf-lato
 ```
 
 ## i3
+#### Installation
+1. Be sure to have the package `i3-gaps` which is a fork of the original `i3wm` that allows to have gaps between windows and all the requirements listed above
+```shell-session
+$ pacman -S i3-gaps
+```
+2. Now replace the config file found in this repository with the one located in ~/.config/i3 and procede with configuration
+#### Configuration
+todo
+
+## i3lock-color
+#### Installation
+todo
+#### Configuration
 todo
 
 ## Dunst
+#### Installation
+todo
+#### Configuration
 todo
 
 ## Polybar
+#### Installation
+todo
+#### Configuration
+todo
+
 #### Default modules in polybar
 * Modules in main polybar: 
   * i3
@@ -82,9 +114,15 @@ todo
 
 
 ## Rofi
+#### Installation
+todo
+#### Configuration
 todo
 
 ## Picom
+#### Installation
+todo
+#### Configuration
 todo
 
 # Troubleshoot
