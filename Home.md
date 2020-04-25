@@ -19,7 +19,7 @@ Welcome to simonvic dotfiles wiki!
   * [Redshift](https://github.com/simonvic/dotfiles/wiki/Keybindings#redshift)
   * [Music](https://github.com/simonvic/dotfiles/wiki/Keybindings#music)
   * [Notifications](https://github.com/simonvic/dotfiles/wiki/Keybindings#other)
-  * [Other]()
+  * [Other](https://github.com/simonvic/dotfiles/wiki/Keybindings#other)
 * [Scripts](https://github.com/simonvic/dotfiles/wiki/Scripts)
   * [General](https://github.com/simonvic/dotfiles/wiki/Scripts#general)
     * [Brightness and Redshift manager (brightness.sh)](https://github.com/simonvic/dotfiles/wiki/Scripts#brightnesssh)
