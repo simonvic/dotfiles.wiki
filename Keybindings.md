@@ -88,3 +88,4 @@
 |:-----------:|:----------------:|:----:|:-----:|:---:|
 | Lock the session |         •        |      |       |  l  |
 | Open gnome calculator |                  |      |       |  XF86Calculator  |
+| TODO list |   •  |      |       |  t  |
