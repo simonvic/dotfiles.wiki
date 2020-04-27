@@ -82,10 +82,17 @@
 | Close first notification |         •        |   •  |       |  n  |
 |  Close all notification  |         •        |   •  |   •   |  n  |
 
+### ToDo script
+|     Command    | Main<br>Modifier | Ctrl | Shift | Key |
+|:--------------:|:----------------:|:----:|:-----:|:---:|
+|  Show "to-do"  |         •        |      |       |  t  |
+|   Show "done"  |         •        |   •  |       |  t  |
+| Show "deleted" |         •        |      |   •   |  t  |
+|   Show "all"   |         •        |   •  |   •   |  t  |
+
 ### Other
 
 |   Command   | Main<br>Modifier | Ctrl | Shift | Key / Media Key |
 |:-----------:|:----------------:|:----:|:-----:|:---:|
 | Lock the session |         •        |      |       |  l  |
 | Open gnome calculator |                  |      |       |  XF86Calculator  |
-| TODO list |   •  |      |       |  t  |
