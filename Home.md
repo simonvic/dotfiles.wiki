@@ -1,5 +1,6 @@
 Welcome to simonvic dotfiles wiki!
 
+***The WIKI is still in the making and not 100% accurate***
 * [Installation and Configuration](https://github.com/simonvic/dotfiles/wiki/Installation-and-Configuration)
   * [Requirements](https://github.com/simonvic/dotfiles/wiki/Installation-and-Configuration#requirements)
   * [Theme and Fonts](https://github.com/simonvic/dotfiles/wiki/Installation-and-Configuration#gtk-theme-icons-theme-and-fonts)
