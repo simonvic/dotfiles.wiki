@@ -276,13 +276,75 @@ Open `drawBar.sh` with your favorite text editor and edit accordignly
 
 # Polybar related
 
-## aur_updates.sh
-todo
-## fan.sh
-todo
 ## polybar-manager.sh
-todo
+`polybar-manager.sh` is a wrapper for polybar made for easier management of many polybars and with some cool features.
+
+To see how to add a polybar and other stuff check out the Configuration
+
+#### Usage
+
+- Launch polybar
+  ```
+  ./polybar-manager.sh launch
+  ```
+
+- Hide/show a specific polybar
+  ```
+  ./polybar-manager.sh toggle <id>
+  ```
+
+- Show all polybars
+  ```
+  ./polybar-manager.sh showAll
+  ```
+
+- Hide the specified polybar
+  ```
+  ./polybar-manager.sh hide <id>
+  ```
+
+- Show the specified polybar
+  ```
+  ./polybar-manager.sh show <id>
+  ```
+
+- Hide all polybar
+  ```
+  ./polybar-manager.sh hideAll
+  ```
+
+- Print the status for the specified polybar (used in polybar as module)
+  ```
+  ./polybar-manager.sh status <id>
+  ```
+
+- Hide/show the tray window
+  ```
+  ./polybar-manager.sh toggleTray
+  ```
+
+- [WIP] Enable intelli-Hide for the specified polybar. By default you move the mouse on top of the screen to show the polybar otherwise hidden
+  ```
+  ./polybar-manager.sh autoHide <id>
+  ```
+
+- [WIP] Drag with mouse the specified polybar. 
+  ```
+  ./polybar-manager.sh drag <id>
+  ```
+
+- [WIP] Resize the specified polybar with the mouse.
+  ```
+  ./polybar-manager.sh resize <id>
+  ```
+
 ## polybar-manager-autohide.sh
 todo
+## aur_updates.sh
+It prints current AUR packages that need to be upgraded
+
+## fan.sh
+It prints the current fan speed in RPM
+
 ## todolist.sh
 todo
