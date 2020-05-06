@@ -338,8 +338,9 @@ To see how to add a polybar and other stuff check out the Configuration
   ./polybar-manager.sh resize <id>
   ```
 
-## polybar-manager-autohide.sh
-todo
+## [WIP] polybar-manager-autohide.sh
+A wrapper for xdotool used in polybar-manager
+
 ## aur_updates.sh
 It prints current AUR packages that need to be upgraded
 
@@ -347,4 +348,4 @@ It prints current AUR packages that need to be upgraded
 It prints the current fan speed in RPM
 
 ## todolist.sh
-todo
+Just a crap script used in a module that create sliding text of the todo list :D
