@@ -13,8 +13,14 @@ $ pacman -Syu
   - `xss-lock` (automatic lockscreen, screensaver and suspend)
   - `feh` (used to change background)
   - `numlockx` (to toggle the numlock on startup)
+  - `xdotool` (used to manage polybar)
+  - `redshift` (it saves your eyes)
+  - `xorg-xbacklight` (brightness )
+  - `scrot` (takes screenshot for the lockscreen)
+  - `imagemagick` (used to edit the screenshot for the lockscreen)
+  - `playerctl` (interfaces with spotify nad other players)
 ```shell_session
-$ pacman -S i3-gaps i3lock-color dunst rofi xss-lock feh numlockx
+$ pacman -S i3-gaps i3lock-color dunst rofi xss-lock feh numlockx xdotool redshift xorg-xbacklight playerctl
 ```
 3. Some packages are not in the official repository, so in order to install do the following. Install `git` to be able to download the packages
 ```shell_session
