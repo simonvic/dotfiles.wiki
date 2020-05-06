@@ -53,7 +53,7 @@
 #### Configuration
 Open `brightness.sh` with your favorite text editor and edit accordignly
 
-
+***
 
 ## restoreRedshift.sh
 A simple script that restore the redshift status and temperature.
@@ -66,7 +66,7 @@ A simple script that restore the redshift status and temperature.
 #### Configuration
 Not needed yet
 
-
+***
 
 ## lockscreen.sh
 
@@ -177,7 +177,7 @@ Not needed yet
 
 - `barPosition`: The position in pixel of the bars (Default: 540)
 
-
+***
 
 ## microphone.sh
 
@@ -203,6 +203,8 @@ Not needed yet
 #### Configuration
 Open `microhpone.sh` with your favorite text editor and edit accordignly
 
+***
+
 ## volume.sh
 `volume.sh` is a wrapper for amixer made for easier management and with a cool Dunst notification as feedback
 
@@ -226,6 +228,7 @@ Open `microhpone.sh` with your favorite text editor and edit accordignly
 #### Configuration
 Open `volume.sh` with your favorite text editor and edit accordignly
 
+***
 
 ## playerctl.sh
 
@@ -260,7 +263,7 @@ Open `volume.sh` with your favorite text editor and edit accordignly
 #### Configuration
 Open `playerctl.sh` with your favorite text editor and edit accordignly
 
-
+***
 
 ## drawBar.sh
 `drawBar.sh` is a script that draw a progress bar with custom characters. Is mainly used with other scripts with the Dunst notification
@@ -273,6 +276,9 @@ Open `playerctl.sh` with your favorite text editor and edit accordignly
   ```
 #### Configuration
 Open `drawBar.sh` with your favorite text editor and edit accordignly
+
+***
+***
 
 # Polybar related
 
@@ -338,14 +344,22 @@ To see how to add a polybar and other stuff check out the Configuration
   ./polybar-manager.sh resize <id>
   ```
 
+***
+
 ## [WIP] polybar-manager-autohide.sh
 A wrapper for xdotool used in polybar-manager
+
+***
 
 ## aur_updates.sh
 It prints current AUR packages that need to be upgraded
 
+***
+
 ## fan.sh
 It prints the current fan speed in RPM
+
+***
 
 ## todolist.sh
 Just a crap script used in a module that create sliding text of the todo list :D
