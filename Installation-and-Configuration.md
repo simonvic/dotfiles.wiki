@@ -175,9 +175,9 @@ Open `lockscreen.sh` with your favorite text editor and edit accordingly
 
 ## Dunst
 #### Installation
-todo
+1. Be sure to follow [Requirements](#requirements) for how to install Dunst
 #### Configuration
-todo
+Refer to the [Arch Wiki](https://wiki.archlinux.org/index.php/Dunst) and the official [Dunst website](https://dunst-project.org/)
 
 ## Polybar
 #### Installation
