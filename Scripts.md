@@ -471,4 +471,4 @@ Be sure to read the [Arch wiki on Cron](https://wiki.archlinux.org/index.php/cro
   ./battery.sh unplug
   ```
 #### Configuration
-Open `todo.sh` with your favorite text editor and edit accordignly
+Open `battery.sh` with your favorite text editor and edit accordignly
