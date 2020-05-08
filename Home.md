@@ -38,5 +38,5 @@ Welcome to simonvic dotfiles wiki!
     * [Sliding TodoList (todolist.sh)](https://github.com/simonvic/dotfiles/wiki/Scripts#todolistsh)
 * Other
   * [Todo manager (todo.sh)](https://github.com/simonvic/dotfiles/wiki/Scripts#todosh)
-  * [Battery manager (battery-manager.sh)](https://github.com/simonvic/dotfiles/wiki/Scripts#battery-managersh)
+  * [Battery manager (battery.sh)](https://github.com/simonvic/dotfiles/wiki/Scripts#batterysh)
     
