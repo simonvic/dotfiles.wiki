@@ -438,3 +438,37 @@ $ chmod +x drawBar.sh
   ```
 #### Configuration
 Open `todo.sh` with your favorite text editor and edit accordignly
+
+## battery.sh
+#### Installation
+1. Be sure to make the script executable
+```shell_session
+$ chmod +x battery.sh
+```
+
+2. Call this script on a crontab
+Be sure to read the [Arch wiki on Cron](https://wiki.archlinux.org/index.php/cron) to install all the components you need and how to use them
+
+#### Usage
+
+- Monitor the battery status (preferably used in a crontab)
+  ```
+  ./battery.sh monitor 
+  ```
+
+- Show current information on the battery
+  ```
+  ./battery.sh current
+  ```
+
+- Show notification about plugging AC
+  ```
+  ./battery.sh plugin
+  ```
+
+- Show notification about unplugging AC
+  ```
+  ./battery.sh unplug
+  ```
+#### Configuration
+Open `todo.sh` with your favorite text editor and edit accordignly
