@@ -368,6 +368,16 @@ Just a crap script used in a module that create sliding text of the todo list :D
 ***
 # Other
 ## ToDo.sh
+#### Installation
+1. Be sure to make the script executable
+```shell_session
+$ chmod +x todo.sh
+```
+
+2. (Optional) If you want the Dunst notification make sure to have Dunst and Rofi installed, along side with my drawBar.sh, which also need to be made executable
+```shell_session
+$ chmod +x drawBar.sh
+```
 
 #### Usage
 
