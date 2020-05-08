@@ -426,3 +426,5 @@ Just a crap script used in a module that create sliding text of the todo list :D
   ```
   todo notification [done|todo|deleted]
   ```
+#### Configuration
+Open `todo.sh` with your favorite text editor and edit accordignly
