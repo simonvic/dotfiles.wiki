@@ -363,3 +363,66 @@ It prints the current fan speed in RPM
 
 ## todolist.sh
 Just a crap script used in a module that create sliding text of the todo list :D
+
+***
+***
+# Other
+## ToDo.sh
+
+#### Usage
+
+(It's highly recommended to [create an alias](https://github.com/simonvic/dotfiles/blob/master/.zshrc) for your favorite shell
+
+- Show help
+  ```
+  todo help
+  ```
+
+- List things done, to do or deleted with a name search or id
+  ```
+  todo list [done|todo|deleted] [name|id]
+  ```
+  - Examples
+    ```
+    # quick list things to do
+    todo 
+
+    # quick list things to do containing "buy some milk and"
+    todo "buy some milk and"
+
+    # list things deleted
+    todo list deleted
+
+    # list things done containing "buy some milk and"
+    todo list done "buy some milk and"
+    ```
+
+- Add a new todo 
+  ```
+  todo new <name>
+  ```
+
+- Mark <id> as done
+  ```
+  todo do <id> 
+  ```
+
+- Mark <id> as to do
+  ```
+  todo undo <id> 
+  ```
+
+- Mark <id> as deleted
+  ```
+  todo delete <id> 
+  ```
+
+- Edit the todo list manually
+  ```
+  todo edit
+  ```
+
+- Show dunst notification popup
+  ```
+  todo notification [done|todo|deleted]
+  ```
