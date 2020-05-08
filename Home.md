@@ -36,6 +36,7 @@ Welcome to simonvic dotfiles wiki!
     * [Polybar manager (polybar-manager.sh)](https://github.com/simonvic/dotfiles/wiki/Scripts#polybar-managersh)
     * [IntelliHide Polybar (polybar-manager-autohide.sh)](https://github.com/simonvic/dotfiles/wiki/Scripts#polybar-manager-autohidesh)
     * [Sliding TodoList (todolist.sh)](https://github.com/simonvic/dotfiles/wiki/Scripts#todolistsh)
-  * Other
-    * [Todo manager (todo.sh)](https://github.com/simonvic/dotfiles/wiki/Scripts#todosh)
+* Other
+  * [Todo manager (todo.sh)](https://github.com/simonvic/dotfiles/wiki/Scripts#todosh)
+  * [Battery manager (battery-manager.sh)](https://github.com/simonvic/dotfiles/wiki/Scripts#battery-managersh)
     
