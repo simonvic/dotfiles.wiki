@@ -18,6 +18,7 @@
 |    Run application   |         •         |      |       |  a  |
 |  Run any executable  |         •         |   •  |       |  a  |
 | Switch active window |         •         |      |       | TAB |
+| Show rofi calculator |         •         |      |       |  c  |
 
 
 ### Headphone/speaker volume
