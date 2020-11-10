@@ -1,5 +1,5 @@
 # Requirements
-In order to have the full experience you will have to install all of the below softwares.
+In order to have the full experience you will have to install all of the packages below.
 Using your favorite package manager (i.e. ArchLinux pacman) do the following:
 1. Make sure to update your system
 ```shell_session
@@ -23,7 +23,7 @@ $ pacman -Syu
 ```shell_session
 $ pacman -S i3-gaps i3lock-color dunst rofi xss-lock feh numlockx xdotool redshift xorg-xbacklight playerctl picom
 ```
-3. Some packages are not in the official repository, so in order to install do the following. Install `git` to be able to download the packages
+3. Some packages are not in the official repository, so in order to install do the following. Install `git` to be able to download them
 ```shell_session
 $ pacman -S git
 ```
@@ -55,7 +55,6 @@ to-do finish this
 
 ## Custom scripts
 Lot of the things are based on some of my custom scripts, let's install them
-### Main scripts
 1. The most important scripts need to be in the `PATH` in order to be executed properly. I'll put them in the `~/.local/bin` folder and then add this folder to the `PATH`
 
 It's likely you don't have that folder, along side with some other needed folder, in that case:
@@ -175,6 +174,11 @@ todo
   * Temperature
   * Sliding todo list
 
+## Oh-my-zsh
+#### Installation
+todo
+#### Configuration
+todo
 
 ## Rofi
 #### Installation
