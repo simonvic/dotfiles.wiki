@@ -25,7 +25,7 @@ Welcome to simonvic dotfiles wiki!
   * [General](https://github.com/simonvic/dotfiles/wiki/Scripts#general)
     * [Brightness and Redshift manager (sBrightnessctl)](https://github.com/simonvic/dotfiles/wiki/Scripts#sBrightnessctl)
     * [Redshift restore state (restoreRedshift.sh)](https://github.com/simonvic/dotfiles/wiki/Scripts#restoreredshiftsh)
-    * [Lockscreen (sLockscreen)](https://github.com/simonvic/dotfiles/wiki/Scripts#sLockscreen)
+    * [Lockscreen (sLockscreenctl)](https://github.com/simonvic/dotfiles/wiki/Scripts#sLockscreenctl)
     * [Microphone (sMicrophonectl)](https://github.com/simonvic/dotfiles/wiki/Scripts#sMicrophonectl)
     * [Music (sPlayerctl)](https://github.com/simonvic/dotfiles/wiki/Scripts#sPlayerctl)
     * [Speaker/Headphone volume (sVolumectl)](https://github.com/simonvic/dotfiles/wiki/Scripts#sVolumectl)
