@@ -1,57 +1,57 @@
 # General
 
-## brightness.sh
-`brightness.sh` is a wrapper for xbacklight and redshift for easy management with a cool Dunst notification as feedback
+## sBrightnessctl
+`sBrightnessctl` is a wrapper for xbacklight and redshift for easy management with a cool Dunst notification as feedback
 
 #### Usage
 
 - Increase the brightness by [amount] if specified or the default value otherwise
   ```
-  ./brightness.sh increase [amount]
+  $ sBrightnessctl increase [amount]
   ```
   
 - Decrease the brightness by [amount] if specified or the default value otherwise
   ```
-  ./brightness.sh decrese [amount]
+  $ sBrightnessctl decrese [amount]
   ```
 
 - Set the brightness to <value>
   ```
-  ./brightness.sh set <value>
+  $ sBrightnessctl set <value>
   ```
 
 - Print the current brightness (used for polybar)
   ```
-  ./brightness.sh print
+  $ sBrightnessctl print
   ```
 
 - Lower the brightness to the minimum
   ```
-  ./brightness.sh screensaver
+  $ sBrightnessctl screensaver
   ```
 
 - Toggle on/off redshift
   ```
-  ./brightness.sh redshift toggle
+  $ sBrightnessctl redshift toggle
   ```
 
 - Increase the redshift temperature by [amount] if specified or the default value otherwise
   ```
-  ./brightness.sh redshift increase [amount]
+  $ sBrightnessctl redshift increase [amount]
   ```
 
 - Decrease the redshift temperature by [amount] if specified or the default value otherwise
   ```
-  ./brightness.sh redshift decrease [amount]
+  $ sBrightnessctl redshift decrease [amount]
   ```
 
 - Print the current redshift temperature (used in polybar)
   ```
-  ./brightness.sh redshift print
+  $ sBrightnessctl redshift print
   ```
 
 #### Configuration
-Open `brightness.sh` with your favorite text editor and edit accordignly
+Open `sBrightnessctl` with your favorite text editor and edit accordignly
 
 ***
 
@@ -60,7 +60,7 @@ A simple script that restore the redshift status and temperature.
 
 #### Usage
 ```
-./restoreRedshift.sh
+$ ./restoreRedshift.sh
 ```
 
 #### Configuration
@@ -68,18 +68,18 @@ Not needed yet
 
 ***
 
-## lockscreen.sh
+## sLockscreenctl
 
-`lockscreen.sh` is a wrapper for i3lock-color which allows easier customization and more flexibility
+`sLockscreenctl` is a wrapper for i3lock-color which allows easier customization and more flexibility
 
 #### Usage
 - Lock the screen
 
-  ```./lockscreen.sh -l``` or ```./lockscreen.sh --lock```
+  ```$ sLockscreenctl -l``` or ```$ sLockscreenctl --lock```
 
 - Lock the screen and suspend
 
-  ```./lockscreen.sh -s``` or ```./lockscreen.sh --suspend```
+  ```$ sLockscreenctl -s``` or ```$ sLockscreenctl --suspend```
 
 #### Configuration
 
@@ -114,9 +114,9 @@ Not needed yet
 
 - `dateString`: String format for the date (Default: "%A,%d %B")
 
-- `datePos`: Define the position in pixel (Default: 960:570)
+- `datePos`: Define the position in pixel (Default: 960:620)
 
-- `timeSize`: Font size for the clock (Default: 20)
+- `timeSize`: Font size for the clock (Default: 30)
 
 - `verifyText`: Choose the text to display when checking the password (Default: Verifying...)
 
@@ -179,89 +179,89 @@ Not needed yet
 
 ***
 
-## microphone.sh
+## sMicrophonectl
 
-`microphone.sh` is a wrapper for amixer made for easier management and with a cool Dunst notification as feedback
+`sMicrophonectl` is a wrapper for amixer made for easier management and with a cool Dunst notification as feedback
 
 #### Usage
 
 - Increase input volume by [amount] if specified or the default value otherwise
   ```
-  ./microphone.sh up [amount]
+  $ sMicrophonectl up [amount]
   ```
 
 - Decrease input volume by [amount] if specified or the default value otherwise
   ```
-  ./microphone.sh down [amount]
+  $ sMicrophonectl down [amount]
   ```
 
 - Toggle mute on/off for the microphone
   ```
-  ./microphone.sh mute
+  $ sMicrophonectl mute
   ```
 
 #### Configuration
-Open `microhpone.sh` with your favorite text editor and edit accordignly
+Open `sMicrophonectl` with your favorite text editor and edit accordignly
 
 ***
 
-## volume.sh
-`volume.sh` is a wrapper for amixer made for easier management and with a cool Dunst notification as feedback
+## sVolumectl
+`sVolumectl` is a wrapper for amixer made for easier management and with a cool Dunst notification as feedback
 
 #### Usage
 
 - Increase speaker/headphone volume by [amount] if specified or the default value otherwise
   ```
-  ./volume.sh up [amount]
+  $ sVolumectl up [amount]
   ```
 
 - Decrease speaker/headphone volume by [amount] if specified or the default value otherwise
   ```
-  ./volume.sh down [amount]
+  $ sVolumectl down [amount]
   ```
 
 - Toggle mute on/off for the speaker/headphone
   ```
-  ./volume.sh mute
+  $ sVolumectl mute
   ```
 
 #### Configuration
-Open `volume.sh` with your favorite text editor and edit accordignly
+Open `sVolumectl` with your favorite text editor and edit accordignly
 
 ***
 
-## playerctl.sh
+## sPlayerctl
 
-`playerctl.sh` is a wrapper for playerctl made for easier management and with a cool Dunst notification as feedback. Allows custom spotify notifications with also album picture as icon
+`sPlayerctl` is a wrapper for playerctl made for easier management and with a cool Dunst notification as feedback. Allows custom spotify notifications with also album picture as icon
 
 #### Usage
 
 - Toggle between play and pause
   ```
-  ./playerctl.sh play-pause
+  $ sPlayerctl play-pause
   ```
 
 - Stop music
   ```
-  ./playerctl.sh stop
+  $ sPlayerctl stop
   ```
 
 - Go to the next song
   ```
-  ./playerctl.sh next
+  $ sPlayerctl next
   ```
 
 - Go to the previous song
   ```
-  ./playerctl.sh previous
+  $ sPlayerctl previous
   ```
 
 - Print info of the playing song
   ```
-  ./playerctl.sh info
+  $ sPlayerctl info
   ```
 #### Configuration
-Open `playerctl.sh` with your favorite text editor and edit accordignly
+Open `sPlayerctl` with your favorite text editor and edit accordignly
 
 ***
 
@@ -272,7 +272,7 @@ Open `playerctl.sh` with your favorite text editor and edit accordignly
 
 - Draw the bar
   ```
-  ./drawBar <steps> <length> <drawAsEmpty>
+  $ ./drawBar <steps> <length> <drawAsEmpty>
   ```
 #### Configuration
 Open `drawBar.sh` with your favorite text editor and edit accordignly
@@ -282,8 +282,8 @@ Open `drawBar.sh` with your favorite text editor and edit accordignly
 
 # Polybar related
 
-## polybar-manager.sh
-`polybar-manager.sh` is a wrapper for polybar made for easier management of many polybars and with some cool features.
+## sPolybarctl
+`sPolybarctl` is a wrapper for polybar made for easier management of many polybars and with some cool features.
 
 To see how to add a polybar and other stuff check out the Configuration
 
@@ -291,63 +291,63 @@ To see how to add a polybar and other stuff check out the Configuration
 
 - Launch polybar
   ```
-  ./polybar-manager.sh launch
+  $ sPolybarctl launch
   ```
 
 - Hide/show a specific polybar
   ```
-  ./polybar-manager.sh toggle <id>
+  $ sPolybarctl toggle <polybar-name>
   ```
 
 - Show all polybars
   ```
-  ./polybar-manager.sh showAll
+  $ sPolybarctl show
   ```
 
 - Hide the specified polybar
   ```
-  ./polybar-manager.sh hide <id>
+  $ sPolybarctl hide <polybar-name>
   ```
 
 - Show the specified polybar
   ```
-  ./polybar-manager.sh show <id>
+  $ sPolybarctl show <polybar-name>
   ```
 
 - Hide all polybar
   ```
-  ./polybar-manager.sh hideAll
+  $ sPolybarctl hide
   ```
 
 - Print the status for the specified polybar (used in polybar as module)
   ```
-  ./polybar-manager.sh status <id>
+  $ sPolybarctl status <polybar-name>
   ```
 
 - Hide/show the tray window
   ```
-  ./polybar-manager.sh toggleTray
+  $ sPolybarctl toggleTray
   ```
 
 - [WIP] Enable intelli-Hide for the specified polybar. By default you move the mouse on top of the screen to show the polybar otherwise hidden
   ```
-  ./polybar-manager.sh autoHide <id>
+  $ sPolybarctl autoHide <polybar-name>
   ```
 
 - [WIP] Drag with mouse the specified polybar. 
   ```
-  ./polybar-manager.sh drag <id>
+  $ sPolybarctl drag <polybar-name>
   ```
 
 - [WIP] Resize the specified polybar with the mouse.
   ```
-  ./polybar-manager.sh resize <id>
+  $ sPolybarctl resize <polybar-name>
   ```
 
 ***
 
-## [WIP] polybar-manager-autohide.sh
-A wrapper for xdotool used in polybar-manager
+## [WIP] autohide-polybar.sh
+A wrapper for xdotool used in sPolybarctl
 
 ***
 
@@ -367,11 +367,11 @@ Just a crap script used in a module that create sliding text of the todo list :D
 ***
 ***
 # Other
-## ToDo.sh
+## sTodo
 #### Installation
 1. Be sure to make the script executable
 ```shell_session
-$ chmod +x todo.sh
+$ chmod +x sTodo
 ```
 
 2. (Optional) If you want the Dunst notification make sure to have Dunst and Rofi installed, along side with my drawBar.sh, which also need to be made executable
@@ -381,69 +381,67 @@ $ chmod +x drawBar.sh
 
 #### Usage
 
-(It's highly recommended to [create an alias](https://github.com/simonvic/dotfiles/blob/master/.zshrc) for your favorite shell
-
 - Show help
   ```
-  todo help
+  $ sTodo help
   ```
 
 - List things done, to do or deleted with a name search or id
   ```
-  todo list [done|todo|deleted] [name|id]
+  $ sTodo list [done|todo|deleted] [name|id]
   ```
   - Examples
     ```
     # quick list things to do
-    todo 
+    $ sTodo 
 
     # quick list things to do containing "buy some milk and"
-    todo "buy some milk and"
+    $ sTodo "buy some milk and"
 
     # list things deleted
-    todo list deleted
+    $ sTodo list deleted
 
     # list things done containing "buy some milk and"
-    todo list done "buy some milk and"
+    $ sTodo list done "buy some milk and"
     ```
 
 - Add a new todo 
   ```
-  todo new <name>
+  $ sTodo new <name>
   ```
 
 - Mark <id> as done
   ```
-  todo do <id> 
+  $ sTodo do <id> 
   ```
 
 - Mark <id> as to do
   ```
-  todo undo <id> 
+  $ sTodo undo <id> 
   ```
 
 - Mark <id> as deleted
   ```
-  todo delete <id> 
+  $ sTodo delete <id> 
   ```
 
 - Edit the todo list manually
   ```
-  todo edit
+  $ sTodo edit
   ```
 
 - Show dunst notification popup
   ```
-  todo notification [done|todo|deleted]
+  $ sTodo notification [done|todo|deleted]
   ```
 #### Configuration
-Open `todo.sh` with your favorite text editor and edit accordignly
+Open `sTodo` with your favorite text editor and edit accordignly
 
-## battery.sh
+## sBatteryctl
 #### Installation
 1. Be sure to make the script executable
 ```shell_session
-$ chmod +x battery.sh
+$ chmod +x sBatteryctl
 ```
 
 2. Call this script on a crontab
@@ -453,22 +451,22 @@ Be sure to read the [Arch wiki on Cron](https://wiki.archlinux.org/index.php/cro
 
 - Monitor the battery status (preferably used in a crontab)
   ```
-  ./battery.sh monitor 
+  $ sBatteryctl monitor 
   ```
 
 - Show current information on the battery
   ```
-  ./battery.sh current
+  $ sBatteryctl current
   ```
 
 - Show notification about plugging AC
   ```
-  ./battery.sh plugin
+  $ sBatteryctl plugin
   ```
 
 - Show notification about unplugging AC
   ```
-  ./battery.sh unplug
+  $ sBatteryctl unplug
   ```
 #### Configuration
-Open `battery.sh` with your favorite text editor and edit accordignly
+Open `sBatteryctl` with your favorite text editor and edit accordignly
