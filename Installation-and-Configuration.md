@@ -6,40 +6,94 @@ Using your favorite package manager (i.e. ArchLinux pacman) do the following:
 $ pacman -Syu
 ```
 2. Install the following:
-  - `i3-gaps` (window manager)
-  - `i3lock-color` (lockscreen)
-  - `dunst` (notificatio daemon)
-  - `rofi` (application launcher)
-  - `xss-lock` (automatic lockscreen, screensaver and suspend)
-  - `feh` (used to change background)
-  - `numlockx` (to toggle the numlock on startup)
-  - `xdotool` (used to manage polybar)
-  - `redshift` (it saves your eyes)
-  - `xorg-xbacklight` (brightness )
-  - `scrot` (takes screenshot for the lockscreen)
-  - `imagemagick` (used to edit the screenshot for the lockscreen)
-  - `playerctl` (interfaces with spotify nad other players)
+  - `i3-gaps` - window manager ( [In-depth installation](https://github.com/simonvic/dotfiles/wiki/Installation-and-Configuration#i3) ) 
+  - `i3lock-color` - lockscreen ( [In-depth installation](https://github.com/simonvic/dotfiles/wiki/Installation-and-Configuration#i3lock-color) ) 
+  - `dunst` - notificatio daemon
+  - `rofi` - application launcher ( [In-depth installation](https://github.com/simonvic/dotfiles/wiki/Installation-and-Configuration#rofi) ) 
+  - `xss-lock` - automatic lockscreen, screensaver and suspend
+  - `feh` - used to change background
+  - `numlockx` - to toggle the numlock on startup
+  - `xdotool` - used to manage polybar
+  - `redshift` - it saves your eyes
+  - `xorg-xbacklight` - brightness
+  - `scrot` - takes screenshot for the lockscreen
+  - `imagemagick` - used to edit the screenshot for the lockscreen
+  - `playerctl` - interfaces with spotify, firefox and other players
+  - `picom` - windows compositor, for the fancy transparent windows ( [In-depth installation](https://github.com/simonvic/dotfiles/wiki/Installation-and-Configuration#picom) ) 
 ```shell_session
-$ pacman -S i3-gaps i3lock-color dunst rofi xss-lock feh numlockx xdotool redshift xorg-xbacklight playerctl
+$ pacman -S i3-gaps i3lock-color dunst rofi xss-lock feh numlockx xdotool redshift xorg-xbacklight playerctl picom
 ```
 3. Some packages are not in the official repository, so in order to install do the following. Install `git` to be able to download the packages
 ```shell_session
 $ pacman -S git
 ```
-4. Now you can proceed to clone a repository and then install the packages `polybar` and `picom` (tryone git version)
+4. Now you can proceed to install the following packages
+  - `polybar` - status bar ( [In-depth installation](https://github.com/simonvic/dotfiles/wiki/Installation-and-Configuration#polybar) )
+  - `oh-my-zsh` - a fancy version of zsh :D ( [In-depth installation](https://github.com/simonvic/dotfiles/wiki/Installation-and-Configuration#oh-my-zsh) ) 
+  - `auracle` - AUR helper, only used to retrieve AUR updates at the moment
 ```shell_session
 $ git clone https://aur.archlinux.org/polybar.git
 $ cd polybar
 $ makepkg -si
 
-$ git clone https://aur.archlinux.org/picom-tryone-git.git
-$ cd picom-tryone-git
+$ git clone https://aur.archlinux.org/oh-my-zsh-git.git
+$ cd auracle-git
+$ makepkg -si
+
+$ git clone https://aur.archlinux.org/auracle-git.git
+$ cd auracle-git
 $ makepkg -si
 ```
+## dotfiles
+1. If you haven't done it already, clone this repository
+```shell-session
+$ cd ~/Downloads
+$ git clone https://github.com/simonvic/dotfiles.git
+```
+2. Setup git to track dotfiles update
+to-do finish this
+
+## Custom scripts
+Lot of the things are based on some of my custom scripts, let's install them
+### Main scripts
+1. The most important scripts need to be in the `PATH` in order to be executed properly. I'll put them in the `~/.local/bin` folder and then add this folder to the `PATH`
+
+It's likely you don't have that folder, along side with some other needed folder, in that case:
+```shell-session
+$ mkdir ~/.local/bin
+$ mkdir ~/.config/i3/scripts
+$ mkdir ~/.config/polybar/scripts
+```
+Then add `~/.local/bin` to the `PATH` ( [Arch tutorial](https://wiki.archlinux.org/index.php/environment_variables) on enviroment variables). For my case, open `/etc/profile` with your favorite text editor and append this at the end
+```shell
+# Add custom scripts to PATH
+# If user ID is greater than or equal to 1000 & if ~/.local/bin exists and is a directory & if ~/.local/bin is not already in your $PATH
+# then export ~/.local/bin to your $PATH.
+if [[ $UID -ge 1000 && -d $HOME/.local/bin && -z $(echo $PATH | grep -o $HOME/.local/bin) ]]
+then
+    export PATH="${PATH}:$HOME/.local/bin"
+fi
+
+```
+2. Now we can copy the scripts
+```shell-session
+$ cp ~/Downloads/dotfiles/.local/bin/* ~/.local/bin
+$ cp ~/Downloads/dotfiles/.config/i3/scripts/* ~/.config/i3/scripts
+$ cp ~/Downloads/dotfiles/.config/polybar/scripts/* ~/.config/polybar/scripts
+```
+3. Finally, make them executable
+```shell-session
+$ chmod +x ~/.local/bin/*
+$ chmod +x ~/.config/i3/scripts/*
+$ chmod +x ~/.config/polybar/scripts/*
+```
+
 
 ## GTK Theme, Icons theme and Fonts
 1. Assuming you've followed the [Requirements](#requirements) guide above, you should already have `git` installed; you can now install the GTK theme , the icons theme and the fonts
 ```shell_session
+$ pacman -S ttf-lato ttf-font-awesome
+
 $ git clone https://aur.archlinux.org/vimix-gtk-themes-git.git
 $ cd vimix-gtk-themes-git
 $ makepkg -si
@@ -56,33 +110,27 @@ $ git clone https://aur.archlinux.org/nerd-fonts-iosevka.git
 $ cd nerd-fonts-iosevka
 $ makepkg -si
 
-$ pacman -S ttf-lato
+$ git clone https://aur.archlinux.org/ttf-material-wifi-icons-git.git
+$ cd ttf-material-wifi-icons-git
+$ makepkg -si
 ```
 
 ## i3
 #### Installation
-1. Be sure to have the package `i3-gaps` which is a fork of the original `i3wm` that allows to have gaps between windows and all the requirements listed above in [Requirements](#requirements)
+1. Be sure to have the package `i3-gaps` which is a fork of the original `i3wm` that allows to have gaps between windows, and all the requirements listed above in [Requirements](#requirements)
 
-2. Copy all scripts of this repository to the folder `~/.config/i3/scripts`
-It's very likely you don't have that folder, in that case:
-```shell-session
-$ mkdir ~/.config/i3/scripts
-```
-3. Make sure to give permission to all scripts otherwise you wouldn't be able to execute them
-```shell-session
-$ chmod +x ~/.config/i3/scripts/*
-```
-4. Now replace the config file found in this repository with the one located in `~/.config/i3` and procede with configuration below
+2. Now replace the config file found in this repository with the one located in `~/.config/i3` and procede with configuration below
+
 #### Configuration
 Most of the things you need to know are very well explained on the [official i3 wiki](https://i3wm.org/).
 
 ## i3lock-color
 #### Installation
 1. Be sure to have the package `i3lock-color` which is a fork of the original `i3lock` that allows more personalization and all the requirements listed above in [Requirements](#requirements)
-2. Be sure to have the `brightness.sh` , `playerctl.sh` and `lockscreen.sh` scripts in your `~/.config/i3/scripts` folder. For more info check out [Requirements](#requirements)
+2. Be sure to have the `sBrightnessctl`, `sPlayerctl` and `sLockscreen` scripts in your `~/.local/bin` folder and that are in the `PATH`. For more info check out [Custom scripts](#custom-scripts)
 
 #### Configuration
-Check out [lockscreen.sh](https://github.com/simonvic/dotfiles/wiki/Scripts#configuration-2)
+Check out [sLockscreenctl](https://github.com/simonvic/dotfiles/wiki/Scripts#configuration-2)
 
 ## Dunst
 #### Installation
