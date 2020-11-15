@@ -91,6 +91,12 @@
 | Show "deleted" |         •        |      |   •   |  t  |
 |   Show "all"   |         •        |   •  |   •   |  t  |
 
+### Screenshot
+|    Command   | Main<br>Modifier | Ctrl | Shift | Key |
+|:------------:|:----------------:|:----:|:-----:|:---:|
+|  Select area |         •        |      |   •   |  s  |
+| Whole screen |         •        |   •  |   •   |  s  |
+
 ### Other
 
 |   Command   | Main<br>Modifier | Ctrl | Shift | Key / Media Key |
