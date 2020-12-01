@@ -37,7 +37,7 @@ $ cd polybar
 $ makepkg -si
 
 $ git clone https://aur.archlinux.org/oh-my-zsh-git.git
-$ cd auracle-git
+$ cd oh-my-zsh-git
 $ makepkg -si
 
 $ git clone https://aur.archlinux.org/auracle-git.git
@@ -101,8 +101,8 @@ $ git clone https://aur.archlinux.org/vimix-icon-theme.git
 $ cd vimix-icon-theme
 $ makepkg -si
 
-$ git clone https://aur.archlinux.org/packages/otf-work-sans/
-$ cd otf-work-sans
+$ git clone https://aur.archlinux.org/ttf-work-sans.git
+$ cd ttf-work-sans
 $ makepkg -si
 
 $ git clone https://aur.archlinux.org/nerd-fonts-iosevka.git
