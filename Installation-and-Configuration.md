@@ -7,7 +7,6 @@ $ pacman -Syu
 ```
 2. Install the following:
   - `i3-gaps` - window manager ( [In-depth installation](https://github.com/simonvic/dotfiles/wiki/Installation-and-Configuration#i3) ) 
-  - `i3lock-color` - lockscreen ( [In-depth installation](https://github.com/simonvic/dotfiles/wiki/Installation-and-Configuration#i3lock-color) ) 
   - `dunst` - notificatio daemon
   - `rofi` - application launcher ( [In-depth installation](https://github.com/simonvic/dotfiles/wiki/Installation-and-Configuration#rofi) ) 
   - `xss-lock` - automatic lockscreen, screensaver and suspend
@@ -21,7 +20,7 @@ $ pacman -Syu
   - `playerctl` - interfaces with spotify, firefox and other players
   - `picom` - windows compositor, for the fancy transparent windows ( [In-depth installation](https://github.com/simonvic/dotfiles/wiki/Installation-and-Configuration#picom) ) 
 ```shell_session
-$ pacman -S i3-gaps i3lock-color dunst rofi xss-lock feh numlockx xorg-xwininfo redshift xorg-xbacklight playerctl picom
+$ pacman -S i3-gaps dunst rofi xss-lock feh numlockx xorg-xwininfo redshift xorg-xbacklight playerctl picom
 ```
 3. Some packages are not in the official repository, so in order to install do the following. Install `git` to be able to download them
 ```shell_session
@@ -30,6 +29,7 @@ $ pacman -S git
 4. Now you can proceed to install the following packages
   - `polybar` - status bar ( [In-depth installation](https://github.com/simonvic/dotfiles/wiki/Installation-and-Configuration#polybar) )
   - `oh-my-zsh` - a fancy version of zsh :D ( [In-depth installation](https://github.com/simonvic/dotfiles/wiki/Installation-and-Configuration#oh-my-zsh) ) 
+  - `i3lock-color` - lockscreen ( [In-depth installation](https://github.com/simonvic/dotfiles/wiki/Installation-and-Configuration#i3lock-color) ) 
   - `auracle` - AUR helper, only used to retrieve AUR updates at the moment
 ```shell_session
 $ git clone https://aur.archlinux.org/polybar.git
@@ -38,6 +38,10 @@ $ makepkg -si
 
 $ git clone https://aur.archlinux.org/oh-my-zsh-git.git
 $ cd oh-my-zsh-git
+$ makepkg -si
+
+$ git clone https://aur.archlinux.org/i3lock-color.git
+$ cd i3lock-color
 $ makepkg -si
 
 $ git clone https://aur.archlinux.org/auracle-git.git
