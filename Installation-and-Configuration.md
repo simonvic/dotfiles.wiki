@@ -13,7 +13,7 @@ $ pacman -Syu
   - `xss-lock` - automatic lockscreen, screensaver and suspend
   - `feh` - used to change background
   - `numlockx` - to toggle the numlock on startup
-  - `xdotool` - used to manage polybar
+  - `xorg-xwininfo` - used to manage polybars
   - `redshift` - it saves your eyes
   - `xorg-xbacklight` - brightness
   - `scrot` - takes screenshot for the lockscreen
@@ -21,7 +21,7 @@ $ pacman -Syu
   - `playerctl` - interfaces with spotify, firefox and other players
   - `picom` - windows compositor, for the fancy transparent windows ( [In-depth installation](https://github.com/simonvic/dotfiles/wiki/Installation-and-Configuration#picom) ) 
 ```shell_session
-$ pacman -S i3-gaps i3lock-color dunst rofi xss-lock feh numlockx xdotool redshift xorg-xbacklight playerctl picom
+$ pacman -S i3-gaps i3lock-color dunst rofi xss-lock feh numlockx xorg-xwininfo redshift xorg-xbacklight playerctl picom
 ```
 3. Some packages are not in the official repository, so in order to install do the following. Install `git` to be able to download them
 ```shell_session
