@@ -13,12 +13,13 @@
 
 ### Rofi
 
-|        Command       | Main <br>Modifier | Ctrl | Shift | Key |
-|:--------------------:|:-----------------:|:----:|:-----:|:---:|
-|    Run application   |         •         |      |       |  a  |
-|  Run any executable  |         •         |   •  |       |  a  |
-| Switch active window |         •         |      |       | TAB |
-| Show rofi calculator |         •         |      |       |  c  |
+| Command                         | Main  Modifier | Ctrl | Shift | Key |
+|---------------------------------|----------------|------|-------|-----|
+| Run application / switch window | •              |      |       | a   |
+| Open all available rofi modes   | •              | •    |       | a   |
+| Switch active window            | •              |      |       | TAB |
+| Open calculator                 | •              |      | •     | TAB |
+| Show rofi calculator            | •              |      |       | c   |
 
 
 ### Headphone/speaker volume
