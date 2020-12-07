@@ -484,5 +484,10 @@ Be sure to read the [Arch wiki on Cron](https://wiki.archlinux.org/index.php/cro
   ```
   $ sBatteryctl unplug
   ```
+
+- Stop the computer from going in standby with wakelock
+  ```
+  $ sBatteryctl wakelock toggle {on|off}
+  ```
 #### Configuration
 Open `sBatteryctl` with your favorite text editor and edit accordignly
