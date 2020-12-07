@@ -67,12 +67,14 @@
 
 ### Music 
 
-|     Command     | Main<br>Modifier | Ctrl | Shift |   Media Key   |
-|:---------------:|:----------------:|:----:|:-----:|:-------------:|
-| Play/Pause song |                  |      |       | XF86AudioPlay |
-|    Stop song    |                  |      |       | XF86AudioStop |
-|    Next song    |                  |      |       | XF86AudioNext |
-|  Previous song  |                  |      |       | XF86AudioPrev |
+|               Command              | Main Modifier | Ctrl | Shift |   Media Key   |
+|:----------------------------------:|:-------------:|:----:|:-----:|:-------------:|
+|           Play/Pause song          |               |      |       | XF86AudioPlay |
+|              Stop song             |               |      |       | XF86AudioStop |
+|              Next song             |               |      |       | XF86AudioNext |
+|            Previous song           |               |      |       | XF86AudioPrev |
+|      Select player  to control     |               |   •  |       | XF86AudioPlay |
+| Set auto mode for player selection |               |   •  |   •   | XF86AudioPlay |
 
 
 ### Notifications
