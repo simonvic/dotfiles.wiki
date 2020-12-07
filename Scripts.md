@@ -260,6 +260,22 @@ Open `sVolumectl` with your favorite text editor and edit accordignly
   ```
   $ sPlayerctl info
   ```
+
+- Select the mpris player you wish to control
+  ```
+  $ sPlayerctl select-player [set {auto|<player-name>}]
+  ```
+  - Examples
+    ```
+    # Enable automatic player selection
+    $ sPlayerctl select-player set auto
+
+    # Set "spotify" as the player you want to control
+    $ sPlayerctl select-player set "spotify"
+
+    # Use dunst notifications to select the player
+    $ sPlayerctl select-player
+    ```
 #### Configuration
 Open `sPlayerctl` with your favorite text editor and edit accordignly
 
