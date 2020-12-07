@@ -65,7 +65,7 @@
 | Lower temperature by 400K |                  |   •  |   •   | XF86MonBrightnessDown |
 |      Toggle Redshift      |                  |   •  |       |    XF86ScreenSaver    |
 
-### Music 
+### Media player control 
 
 |               Command              | Main Modifier | Ctrl | Shift |   Media Key   |
 |:----------------------------------:|:-------------:|:----:|:-----:|:-------------:|
