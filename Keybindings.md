@@ -100,7 +100,8 @@
 
 ### Other
 
-|   Command   | Main<br>Modifier | Ctrl | Shift | Key / Media Key |
-|:-----------:|:----------------:|:----:|:-----:|:---:|
-| Lock the session |         •        |      |       |  l  |
-| Open gnome calculator |                  |      |       |  XF86Calculator  |
+|        Command        | Main Modifier | Ctrl | Shift | Key / Media Key |
+|:---------------------:|:-------------:|:----:|:-----:|:---------------:|
+|    Lock the session   |       •       |      |       |        l        |
+|    Toggle ZEN mode    |       •       |      |       |        z        |
+| Open gnome calculator |               |      |       |  XF86Calculator |
