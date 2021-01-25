@@ -49,13 +49,23 @@ $ cd auracle-git
 $ makepkg -si
 ```
 ## dotfiles
-1. If you haven't done it already, clone this repository
+1. Clone this repository
 ```shell-session
-$ cd ~/Downloads
-$ git clone https://github.com/simonvic/dotfiles.git
+$ git clone --bare https://github.com/simonvic/dotfiles.git $HOME/.dotfiles
 ```
-2. Setup git to track dotfiles update
-to-do finish this
+2. Checkout the content of the repository
+```shell-session
+$ git --git-dir=$HOME/.dotfiles/ --work-tree=$HOME checkout
+```
+3. You now have installed my dotfiles. With the power of git you can also check for updates:
+```shell-session 
+$ dotfiles fetch
+```
+or even see what changed in development branch with 
+```shell-session
+$ dotfiles fetch https://github.com/simonvic/dotfiles.git dev:dev && dotfiles log dev --oneline --graph
+```
+
 
 ## Custom scripts
 Lot of the things are based on some of my custom scripts, let's install them
