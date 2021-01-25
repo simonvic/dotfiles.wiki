@@ -71,6 +71,7 @@
 |:----------------------------------:|:-------------:|:----:|:-----:|:-------------:|
 |           Play/Pause song          |               |      |       | XF86AudioPlay |
 |              Stop song             |               |      |       | XF86AudioStop |
+|           Stop all songs           |               |      |   •   | XF86AudioStop |
 |              Next song             |               |      |       | XF86AudioNext |
 |            Previous song           |               |      |       | XF86AudioPrev |
 |      Select player  to control     |               |   •  |       | XF86AudioPlay |
