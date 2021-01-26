@@ -69,25 +69,16 @@ $ dotfiles fetch https://github.com/simonvic/dotfiles.git dev:dev && dotfiles lo
 
 ## Custom scripts
 Lot of the things are based on some of my custom scripts, let's install them
-1. The most important scripts need to be in the `PATH` in order to be executed properly. I'll put them in the `~/.local/bin` folder and then add this folder to the `PATH`
 
-It's likely you don't have that folder, along side with some other needed folder, in that case:
+_If you followed the [guide](https://github.com/simonvic/dotfiles/wiki/Installation-and-Configuration#dotfiles) above you can skip to the 3rd step, otherwise you need to do the following_
+
+1. It's likely you don't have some folders, in that case:
 ```shell-session
 $ mkdir ~/.local/bin
 $ mkdir ~/.config/i3/scripts
 $ mkdir ~/.config/polybar/scripts
 ```
-Then add `~/.local/bin` to the `PATH` ( [Arch tutorial](https://wiki.archlinux.org/index.php/environment_variables) on enviroment variables). For my case, open `/etc/profile` with your favorite text editor and append this at the end
-```shell
-# Add custom scripts to PATH
-# If user ID is greater than or equal to 1000 & if ~/.local/bin exists and is a directory & if ~/.local/bin is not already in your $PATH
-# then export ~/.local/bin to your $PATH.
-if [[ $UID -ge 1000 && -d $HOME/.local/bin && -z $(echo $PATH | grep -o $HOME/.local/bin) ]]
-then
-    export PATH="${PATH}:$HOME/.local/bin"
-fi
 
-```
 2. Now we can copy the scripts
 ```shell-session
 $ cp ~/Downloads/dotfiles/.local/bin/* ~/.local/bin
@@ -100,6 +91,21 @@ $ chmod +x ~/.local/bin/*
 $ chmod +x ~/.config/i3/scripts/*
 $ chmod +x ~/.config/polybar/scripts/*
 ```
+
+4. The most important scripts need to be in the `PATH` in order to be executed properly.
+
+    Add `~/.local/bin` to the `PATH` ( [Arch tutorial](https://wiki.archlinux.org/index.php/environment_variables) on enviroment variables). For my case, open `/etc/profile` with your favorite text editor and append this at the end
+```shell
+# Add custom scripts to PATH
+# If user ID is greater than or equal to 1000 & if ~/.local/bin exists and is a directory & if ~/.local/bin is not already in your $PATH
+# then export ~/.local/bin to your $PATH.
+if [[ $UID -ge 1000 && -d $HOME/.local/bin && -z $(echo $PATH | grep -o $HOME/.local/bin) ]]
+then
+    export PATH="${PATH}:$HOME/.local/bin"
+fi
+
+```
+
 
 
 ## GTK Theme, Icons theme and Fonts
