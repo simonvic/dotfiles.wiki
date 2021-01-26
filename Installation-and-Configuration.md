@@ -133,29 +133,29 @@ _If you followed the [guide](https://github.com/simonvic/dotfiles/wiki/Installat
 
 ## GTK Theme, Icons theme and Fonts
 1. Assuming you've followed the [Requirements](#requirements) guide above, you should already have `git` installed; you can now install the GTK theme , the icons theme and the fonts
-```shell_session
-$ pacman -S ttf-lato ttf-font-awesome
+    ```shell_session
+    $ pacman -S ttf-lato ttf-font-awesome
 
-$ git clone https://aur.archlinux.org/vimix-gtk-themes-git.git
-$ cd vimix-gtk-themes-git
-$ makepkg -si
+    $ git clone https://aur.archlinux.org/vimix-gtk-themes-git.git
+    $ cd vimix-gtk-themes-git
+    $ makepkg -si
 
-$ git clone https://aur.archlinux.org/vimix-icon-theme.git
-$ cd vimix-icon-theme
-$ makepkg -si
+    $ git clone https://aur.archlinux.org/vimix-icon-theme.git
+    $ cd vimix-icon-theme
+    $ makepkg -si
 
-$ git clone https://aur.archlinux.org/ttf-work-sans.git
-$ cd ttf-work-sans
-$ makepkg -si
+    $ git clone https://aur.archlinux.org/ttf-work-sans.git
+    $ cd ttf-work-sans
+    $ makepkg -si
 
-$ git clone https://aur.archlinux.org/nerd-fonts-iosevka.git
-$ cd nerd-fonts-iosevka
-$ makepkg -si
+    $ git clone https://aur.archlinux.org/nerd-fonts-iosevka.git
+    $ cd nerd-fonts-iosevka
+    $ makepkg -si
 
-$ git clone https://aur.archlinux.org/ttf-material-wifi-icons-git.git
-$ cd ttf-material-wifi-icons-git
-$ makepkg -si
-```
+    $ git clone https://aur.archlinux.org/ttf-material-wifi-icons-git.git
+    $ cd ttf-material-wifi-icons-git
+    $ makepkg -si
+    ```
 
 ## i3
 #### Installation
