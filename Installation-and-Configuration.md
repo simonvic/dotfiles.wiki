@@ -2,69 +2,89 @@
 In order to have the full experience you will have to install all of the packages below.
 Using your favorite package manager (i.e. ArchLinux pacman) do the following:
 1. Make sure to update your system
-```shell_session
-$ pacman -Syu
-```
+
+    ```shell_session
+    $ pacman -Syu
+    ```
 2. Install the following:
-  - `i3-gaps` - window manager ( [In-depth installation](https://github.com/simonvic/dotfiles/wiki/Installation-and-Configuration#i3) ) 
-  - `dunst` - notificatio daemon
-  - `rofi` - application launcher ( [In-depth installation](https://github.com/simonvic/dotfiles/wiki/Installation-and-Configuration#rofi) ) 
-  - `xss-lock` - automatic lockscreen, screensaver and suspend
-  - `feh` - used to change background
-  - `numlockx` - to toggle the numlock on startup
-  - `xorg-xwininfo` - used to manage polybars
-  - `redshift` - it saves your eyes
-  - `xorg-xbacklight` - brightness
-  - `scrot` - takes screenshot for the lockscreen
-  - `imagemagick` - used to edit the screenshot for the lockscreen
-  - `playerctl` - interfaces with spotify, firefox and other players
-  - `picom` - windows compositor, for the fancy transparent windows ( [In-depth installation](https://github.com/simonvic/dotfiles/wiki/Installation-and-Configuration#picom) ) 
-```shell_session
-$ pacman -S i3-gaps dunst rofi xss-lock feh numlockx xorg-xwininfo redshift xorg-xbacklight playerctl picom
-```
+
+      - `i3-gaps` - window manager ( [In-depth installation](https://github.com/simonvic/dotfiles/wiki/Installation-and-Configuration#i3) ) 
+      - `dunst` - notificatio daemon
+      - `rofi` - application launcher ( [In-depth installation](https://github.com/simonvic/dotfiles/wiki/Installation-and-Configuration#rofi) ) 
+      - `xss-lock` - automatic lockscreen, screensaver and suspend
+      - `feh` - used to change background
+      - `numlockx` - to toggle the numlock on startup
+      - `xorg-xwininfo` - used to manage polybars
+      - `redshift` - it saves your eyes
+      - `xorg-xbacklight` - brightness
+      - `scrot` - takes screenshot for the lockscreen
+      - `imagemagick` - used to edit the screenshot for the lockscreen
+      - `playerctl` - interfaces with spotify, firefox and other players
+      - `picom` - windows compositor, for the fancy transparent windows ( [In-depth installation](https://github.com/simonvic/dotfiles/wiki/Installation-and-Configuration#picom) ) 
+    ```shell_session
+    $ pacman -S i3-gaps dunst rofi xss-lock feh numlockx xorg-xwininfo redshift xorg-xbacklight playerctl picom
+    ```
+
 3. Some packages are not in the official repository, so in order to install do the following. Install `git` to be able to download them
-```shell_session
-$ pacman -S git
-```
+
+    ```shell_session
+    $ pacman -S git
+    ```
+
+  
 4. Now you can proceed to install the following packages
-  - `polybar` - status bar ( [In-depth installation](https://github.com/simonvic/dotfiles/wiki/Installation-and-Configuration#polybar) )
-  - `oh-my-zsh` - a fancy version of zsh :D ( [In-depth installation](https://github.com/simonvic/dotfiles/wiki/Installation-and-Configuration#oh-my-zsh) ) 
-  - `i3lock-color` - lockscreen ( [In-depth installation](https://github.com/simonvic/dotfiles/wiki/Installation-and-Configuration#i3lock-color) ) 
-  - `auracle` - AUR helper, only used to retrieve AUR updates at the moment
-```shell_session
-$ git clone https://aur.archlinux.org/polybar.git
-$ cd polybar
-$ makepkg -si
+      - `polybar` - status bar ( [In-depth installation](https://github.com/simonvic/dotfiles/wiki/Installation-and-Configuration#polybar) )
+      - `oh-my-zsh` - a fancy version of zsh :D ( [In-depth installation](https://github.com/simonvic/dotfiles/wiki/Installation-and-Configuration#oh-my-zsh) ) 
+      - `i3lock-color` - lockscreen ( [In-depth installation](https://github.com/simonvic/dotfiles/wiki/Installation-and-Configuration#i3lock-color) ) 
+      - `auracle` - AUR helper, only used to retrieve AUR updates at the moment
 
-$ git clone https://aur.archlinux.org/oh-my-zsh-git.git
-$ cd oh-my-zsh-git
-$ makepkg -si
+    ```shell_session
+    $ git clone https://aur.archlinux.org/polybar.git
+    $ cd polybar
+    $ makepkg -si
 
-$ git clone https://aur.archlinux.org/i3lock-color.git
-$ cd i3lock-color
-$ makepkg -si
+    $ git clone https://aur.archlinux.org/oh-my-zsh-git.git
+    $ cd oh-my-zsh-git
+    $ makepkg -si
 
-$ git clone https://aur.archlinux.org/auracle-git.git
-$ cd auracle-git
-$ makepkg -si
-```
+    $ git clone https://aur.archlinux.org/i3lock-color.git
+    $ cd i3lock-color
+    $ makepkg -si
+
+    $ git clone https://aur.archlinux.org/auracle-git.git
+    $ cd auracle-git
+    $ makepkg -si
+    ```
+
 ## dotfiles
 1. Clone this repository
-```shell-session
-$ git clone --bare https://github.com/simonvic/dotfiles.git $HOME/.dotfiles
-```
+
+    ```shell-session
+    $ git clone --bare https://github.com/simonvic/dotfiles.git $HOME/.dotfiles
+    ```
+
 2. Checkout the content of the repository
-```shell-session
-$ git --git-dir=$HOME/.dotfiles/ --work-tree=$HOME checkout
-```
-3. You now have installed my dotfiles. With the power of git you can also check for updates:
-```shell-session 
-$ dotfiles fetch
-```
-or even see what changed in development branch with 
-```shell-session
-$ dotfiles fetch https://github.com/simonvic/dotfiles.git dev:dev && dotfiles log dev --oneline --graph
-```
+
+    ```shell-session
+    $ git --git-dir=$HOME/.dotfiles/ --work-tree=$HOME checkout
+    ```
+
+3. Hide untracked files
+
+    ```shell-session
+    $ git --git-dir=$HOME/.dotfiles/ --work-tree=$HOME config --local status.showUntrackedFiles no
+    ```
+
+4. You now have installed my dotfiles. With the power of git you can also check for updates:
+
+    ```shell-session 
+    $ dotfiles fetch
+    ```
+    or even see what changed in development branch with
+
+    ```shell-session
+    $ dotfiles fetch https://github.com/simonvic/dotfiles.git dev:dev && dotfiles log dev --oneline --graph
+    ```
 
 
 ## Custom scripts
@@ -73,66 +93,69 @@ Lot of the things are based on some of my custom scripts, let's install them
 _If you followed the [guide](https://github.com/simonvic/dotfiles/wiki/Installation-and-Configuration#dotfiles) above you can skip to the 3rd step, otherwise you need to do the following_
 
 1. It's likely you don't have some folders, in that case:
-```shell-session
-$ mkdir ~/.local/bin
-$ mkdir ~/.config/i3/scripts
-$ mkdir ~/.config/polybar/scripts
-```
+
+    ```shell-session
+    $ mkdir ~/.local/bin
+    $ mkdir ~/.config/i3/scripts
+    $ mkdir ~/.config/polybar/scripts
+    ```
 
 2. Now we can copy the scripts
-```shell-session
-$ cp ~/Downloads/dotfiles/.local/bin/* ~/.local/bin
-$ cp ~/Downloads/dotfiles/.config/i3/scripts/* ~/.config/i3/scripts
-$ cp ~/Downloads/dotfiles/.config/polybar/scripts/* ~/.config/polybar/scripts
-```
+
+    ```shell-session
+    $ cp ~/Downloads/dotfiles/.local/bin/* ~/.local/bin
+    $ cp ~/Downloads/dotfiles/.config/i3/scripts/* ~/.config/i3/scripts
+    $ cp ~/Downloads/dotfiles/.config/polybar/scripts/* ~/.config/polybar/scripts
+    ```
 3. Finally, make them executable
-```shell-session
-$ chmod +x ~/.local/bin/*
-$ chmod +x ~/.config/i3/scripts/*
-$ chmod +x ~/.config/polybar/scripts/*
-```
+
+    ```shell-session
+    $ chmod +x ~/.local/bin/*
+    $ chmod +x ~/.config/i3/scripts/*
+    $ chmod +x ~/.config/polybar/scripts/*
+    ```
 
 4. The most important scripts need to be in the `PATH` in order to be executed properly.
 
     Add `~/.local/bin` to the `PATH` ( [Arch tutorial](https://wiki.archlinux.org/index.php/environment_variables) on enviroment variables). For my case, open `/etc/profile` with your favorite text editor and append this at the end
-```shell
-# Add custom scripts to PATH
-# If user ID is greater than or equal to 1000 & if ~/.local/bin exists and is a directory & if ~/.local/bin is not already in your $PATH
-# then export ~/.local/bin to your $PATH.
-if [[ $UID -ge 1000 && -d $HOME/.local/bin && -z $(echo $PATH | grep -o $HOME/.local/bin) ]]
-then
-    export PATH="${PATH}:$HOME/.local/bin"
-fi
 
-```
+    ```shell-session
+    # Add custom scripts to PATH
+    # If user ID is greater than or equal to 1000 & if ~/.local/bin exists and is a directory & if ~/.local/bin is not already in your $PATH
+    # then export ~/.local/bin to your $PATH.
+    if [[ $UID -ge 1000 && -d $HOME/.local/bin && -z $(echo $PATH | grep -o $HOME/.local/bin) ]]
+    then
+        export PATH="${PATH}:$HOME/.local/bin"
+    fi
+    ```
 
 
 
 ## GTK Theme, Icons theme and Fonts
 1. Assuming you've followed the [Requirements](#requirements) guide above, you should already have `git` installed; you can now install the GTK theme , the icons theme and the fonts
-```shell_session
-$ pacman -S ttf-lato ttf-font-awesome
+    ```shell_session
+    $ pacman -S ttf-lato ttf-font-awesome
 
-$ git clone https://aur.archlinux.org/vimix-gtk-themes-git.git
-$ cd vimix-gtk-themes-git
-$ makepkg -si
+    $ git clone https://aur.archlinux.org/vimix-gtk-themes-git.git
+    $ cd vimix-gtk-themes-git
+    $ makepkg -si
 
-$ git clone https://aur.archlinux.org/vimix-icon-theme.git
-$ cd vimix-icon-theme
-$ makepkg -si
+    $ git clone https://aur.archlinux.org/vimix-icon-theme.git
+    $ cd vimix-icon-theme
+    $ makepkg -si
 
-$ git clone https://aur.archlinux.org/ttf-work-sans.git
-$ cd ttf-work-sans
-$ makepkg -si
+    $ git clone https://aur.archlinux.org/ttf-work-sans.git
+    $ cd ttf-work-sans
+    $ makepkg -si
 
-$ git clone https://aur.archlinux.org/nerd-fonts-iosevka.git
-$ cd nerd-fonts-iosevka
-$ makepkg -si
+    $ git clone https://aur.archlinux.org/nerd-fonts-iosevka.git
+    $ cd nerd-fonts-iosevka
+    $ makepkg -si
 
-$ git clone https://aur.archlinux.org/ttf-material-wifi-icons-git.git
-$ cd ttf-material-wifi-icons-git
-$ makepkg -si
-```
+    $ git clone https://aur.archlinux.org/ttf-material-wifi-icons-git.git
+    $ cd ttf-material-wifi-icons-git
+    $ makepkg -si
+    ```
 
 ## i3
 #### Installation
