@@ -75,11 +75,11 @@ Not needed yet
 #### Usage
 - Lock the screen
 
-  ```$ sLockscreenctl -l``` or ```$ sLockscreenctl --lock```
+  ```$ sLockscreenctl l``` or ```$ sLockscreenctl lock```
 
 - Lock the screen and suspend
 
-  ```$ sLockscreenctl -s``` or ```$ sLockscreenctl --suspend```
+  ```$ sLockscreenctl s``` or ```$ sLockscreenctl suspend```
 
 #### Configuration
 
@@ -133,6 +133,8 @@ Not needed yet
 - `greeterText`: Text to show as greeter
 
 - `showSongAsGreeter`: Use the `playerctl.sh` script to show current playing song instead of greeter (will override the _greeterText_ if set to true (Default: true) 
+
+- `stopAllPlayersOnSuspend`: will stop all music players if any, before suspending (Default: true)
 
 
 ##### Settings for the circle indicator
