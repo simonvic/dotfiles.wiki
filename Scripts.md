@@ -53,7 +53,8 @@
 #### Configuration
 Open `sBrightnessctl` with your favorite text editor and edit accordignly
 
-***
+<br>
+<br>
 
 ## restoreRedshift.sh
 A simple script that restore the redshift status and temperature.
@@ -66,7 +67,29 @@ $ ./restoreRedshift.sh
 #### Configuration
 Not needed yet
 
-***
+<br>
+<br>
+
+
+## sBluetoothctl
+`sBluetoothctl` is a simple wrapper for bluetoothctl
+
+#### Usage
+
+- Change power status
+  ```
+  $ sBluetoothctl power <toggle|on|off>
+  ```
+
+- Power on bluetooth if necessary and connect to a device using its UUID (xx:xx:xx:xx:xx:xx) or its device Name (i.e. 'Galaxy buds')
+  ```
+  $ connect <device UUID|device Name>
+  ```
+#### Configuration
+Open `sBluetoothctl` with your favorite text editor and edit accordignly
+
+<br>
+<br>
 
 ## sLockscreenctl
 
@@ -179,7 +202,9 @@ Not needed yet
 
 - `barPosition`: The position in pixel of the bars (Default: 540)
 
-***
+<br>
+<br>
+
 
 ## sMicrophonectl
 
@@ -205,7 +230,9 @@ Not needed yet
 #### Configuration
 Open `sMicrophonectl` with your favorite text editor and edit accordignly
 
-***
+<br>
+<br>
+
 
 ## sVolumectl
 `sVolumectl` is a wrapper for amixer made for easier management and with a cool Dunst notification as feedback
@@ -230,7 +257,9 @@ Open `sMicrophonectl` with your favorite text editor and edit accordignly
 #### Configuration
 Open `sVolumectl` with your favorite text editor and edit accordignly
 
-***
+<br>
+<br>
+
 
 ## sPlayerctl
 
@@ -281,7 +310,9 @@ Open `sVolumectl` with your favorite text editor and edit accordignly
 #### Configuration
 Open `sPlayerctl` with your favorite text editor and edit accordignly
 
-***
+<br>
+<br>
+
 
 ## drawBar.sh
 `drawBar.sh` is a script that draw a progress bar with custom characters. Is mainly used with other scripts with the Dunst notification
@@ -295,8 +326,9 @@ Open `sPlayerctl` with your favorite text editor and edit accordignly
 #### Configuration
 Open `drawBar.sh` with your favorite text editor and edit accordignly
 
-***
-***
+<br>
+<br>
+<br>
 
 # Polybar related
 
@@ -342,6 +374,23 @@ To see how to add a polybar and other stuff check out the Configuration
   $ sPolybarctl status <polybar-name>
   ```
 
+- Send an inter-process message
+  - if using command=hook, use [hook-id] to specify the index (1-based) of the hook configured in the polybar config. (Default: 1)
+  - use [polybar-name] to send the IPC message to the specified polybar. (Default: all polybars)
+  ```
+  $ sPolybarctl ipc <command=(action|cmd|hook)> <payload> [hook-id] [polybar-name]
+  ```
+  Examples:
+  ```
+  $ sPolybarctl ipc action "#open.1" myBar     # simulate the menu open on the 'myBar' bar 
+  $ sPolybarctl ipc action "#date.toggle"      # simulate the toggle action on date modules on all bars
+  $ sPolybarctl ipc cmd show myOtherBar        # show the 'myOtherBar' bar
+  $ sPolybarctl ipc cmd hide                   # hide all bars
+  $ sPolybarctl ipc hook myModule              # call the first defined hook of 'myModule' in all bars
+  $ sPolybarctl ipc hook myModule 2            # call the second defined hook of 'myModule' in all bars
+  $ sPolybarctl ipc hook myModule 2 myBar      # call the first defined hook of 'myModule' in all bars 'myBar'
+  ```
+
 - Hide/show the tray window
   ```
   $ sPolybarctl toggleTray
@@ -362,28 +411,32 @@ To see how to add a polybar and other stuff check out the Configuration
   $ sPolybarctl resize <polybar-name>
   ```
 
-***
+<br>
+<br>
+
 
 ## [WIP] autohide-polybar.sh
 A wrapper for xdotool used in sPolybarctl
 
-***
+<br>
 
 ## aur_updates.sh
 It prints current AUR packages that need to be upgraded
 
-***
+<br>
 
 ## fan.sh
 It prints the current fan speed in RPM
 
-***
+<br>
 
 ## todolist.sh
 Just a crap script used in a module that create sliding text of the todo list :D
 
-***
-***
+<br>
+<br>
+<br>
+
 # Other
 ## sTodo
 #### Installation
@@ -454,6 +507,9 @@ $ chmod +x drawBar.sh
   ```
 #### Configuration
 Open `sTodo` with your favorite text editor and edit accordignly
+
+<br>
+<br>
 
 ## sBatteryctl
 #### Installation
