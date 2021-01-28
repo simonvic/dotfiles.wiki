@@ -83,7 +83,7 @@ Not needed yet
 
 - Power on bluetooth if necessary and connect to a device using its UUID (xx:xx:xx:xx:xx:xx) or its device Name (i.e. 'Galaxy buds')
   ```
-  $ connect <device UUID|device Name>
+  $ sBluetoothctl connect <device UUID|device Name>
   ```
 #### Configuration
 Open `sBluetoothctl` with your favorite text editor and edit accordignly
