@@ -97,12 +97,14 @@ Open `sBluetoothctl` with your favorite text editor and edit accordignly
 
 #### Usage
 - Lock the screen
-
-  ```$ sLockscreenctl l``` or ```$ sLockscreenctl lock```
+  ```
+  $ sLockscreenctl lock
+  ```
 
 - Lock the screen and suspend
-
-  ```$ sLockscreenctl s``` or ```$ sLockscreenctl suspend```
+  ```
+  $ sLockscreenctl suspend
+  ```
 
 #### Configuration
 
