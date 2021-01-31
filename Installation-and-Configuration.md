@@ -78,12 +78,12 @@ Using your favorite package manager (i.e. ArchLinux pacman) do the following:
 4. You now have installed my dotfiles. With the power of git you can also check for updates:
 
     ```shell-session 
-    $ dotfiles fetch
+    $ dotfiles fetch --tags
     ```
     or even see what changed in development branch with
 
     ```shell-session
-    $ dotfiles fetch https://github.com/simonvic/dotfiles.git dev:dev && dotfiles log dev --oneline --graph
+    $ dotfiles fetch --tags https://github.com/simonvic/dotfiles.git dev:dev && dotfiles log dev --oneline --graph
     ```
 
 
