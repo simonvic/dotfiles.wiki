@@ -240,10 +240,13 @@ If the output is different, check if there are any other rules taking precedence
 	```
 <br>
 
-3. ~~Set the theme~~
+3. Set the theme
 	
-	~~You can do it manually by following [this guide](https://wiki.archlinux.org/title/GTK#Configuration) or with (preferibly) `lxappearance`~~
-	~~and then launch it~~
+	Add the following to `~/.config/gtk-3.0/settings.ini`
+	> [Settings] <br>
+	> gtk-theme-name=vimix-dark-ruby <br>
+	> gtk-icon-theme-name=Vimix-Ruby-dark <br>
+	> gtk-font-name=Sans 11
 
 <br><br><br>
 
