@@ -1,5 +1,7 @@
 🚧 THE WIKI WILL SOON BE UPDATED FOR UPDATE 2.6.0 🚧
 
+In the meanwhile you can [read the changelog](https://github.com/simonvic/dotfiles/releases/tag/v2.6.0)
+
 🚧 IT CURRENTLY IS VERY OUTDATED!!! 🚧
 
 Welcome to simonvic dotfiles wiki!
