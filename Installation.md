@@ -316,6 +316,15 @@ Personally I love [ly](https://github.com/fairyglade/ly); other alternatives can
 
 # Suggestions
 
+- Change terminal color with Gogh
+    ```bash
+    bash -c "$(wget -qO- https://git.io/vQgMr)"
+    ```
+    Personally I like `Dark Pastel` (38)
+
+
+<br>
+
 - Ranger file manager
 	```bash
 	sudo pacman -S ranger ueberzug
@@ -333,7 +342,7 @@ Personally I love [ly](https://github.com/fairyglade/ly); other alternatives can
 	> set preview_images_method ueberzug <br>
 	> set draw_borders both
 
-<br><br><br>
+<br>
 
 - htop resource monitor
 	```bash
