@@ -192,7 +192,7 @@ For Arch users:
 
 <br>
 
-The dotfiles also come with a [fontconfig ](https://github.com/simonvic/dotfiles/blob/master/.config/fontconfig/conf.d/60-simonvic-prefs.conf) to specify preferred fonts.
+The dotfiles also come with a [fontconfig rule](https://github.com/simonvic/dotfiles/blob/master/.config/fontconfig/conf.d/60-simonvic-prefs.conf) to specify preferred fonts.
 
 
 To make sure the rule has been correctly loaded
@@ -214,11 +214,9 @@ fc-match serif
 fc-match monospace
 ```
 The output should be something similar to this
-> WorkSans-Regular.ttf: "Work Sans" "Regular"
->
-> LiberationSerif-Regular.ttf: "Liberation Serif" "Regular"
->
-> SourceCodePro-Regular.otf: "Source Code Pro" "Regular"
+> WorkSans-Regular.ttf: "Work Sans" "Regular" <br>
+> LiberationSerif-Regular.ttf: "Liberation Serif" "Regular" <br>
+> SourceCodePro-Regular.otf: "Source Code Pro" "Regular" 
 
 If the output is different, check if there are any other rules taking precedence over `60-simonvic-prefs.conf` [FontConfig wiki](https://wiki.archlinux.org/title/Font_configuration)
 
@@ -245,16 +243,13 @@ If the output is different, check if there are any other rules taking precedence
 3. ~~Set the theme~~
 	
 	~~You can do it manually by following [this guide](https://wiki.archlinux.org/title/GTK#Configuration) or with (preferibly) `lxappearance`~~
-	```bash
-	sudo pacman -S lxappearance-gtk3
-	```
 	~~and then launch it~~
 
 <br><br><br>
 
 ### Dependencies
 
-To be able to launch the `i3-gaps` window manager need [xorg](https://wiki.archlinux.org/title/Xorg) and, unless you don't want to manually start xorg with [xinit](https://wiki.archlinux.org/title/Xinit), you should install a [display manager](https://wiki.archlinux.org/title/Display_manager).<br>
+To be able to launch the `i3-gaps` window manager you need [xorg](https://wiki.archlinux.org/title/Xorg) and, unless you don't want to manually start xorg with [xinit](https://wiki.archlinux.org/title/Xinit), you should install a [display manager](https://wiki.archlinux.org/title/Display_manager).<br>
 Personally I love [ly](https://github.com/fairyglade/ly); other alternatives can be found [here](https://wiki.archlinux.org/title/Display_manager#List_of_display_managers)<br>
 
 1. Install xorg
@@ -319,7 +314,7 @@ Personally I love [ly](https://github.com/fairyglade/ly); other alternatives can
 
 <br><br><br><br>
 
-### Suggestions
+## Suggestions
 
 - Ranger file manager
 	```bash
@@ -333,11 +328,12 @@ Personally I love [ly](https://github.com/fairyglade/ly); other alternatives can
 	echo "default_linemode devicons" >> $HOME/.config/ranger/rc.conf
 	```
 	Edit `~/.config/ranger/rc.conf` and change settings to
-	> set vcs_aware true
-	> set preview_images true
-	> set preview_images_method ueberzug
+	> set vcs_aware true <br>
+	> set preview_images true <br>
+	> set preview_images_method ueberzug <br>
 	> set draw_borders both
-<br>
+
+<br><br><br>
 
 - htop resource monitor
 	```bash
