@@ -319,35 +319,84 @@ Personally I love [ly](https://github.com/fairyglade/ly); other alternatives can
 
 # Suggestions
 
-- Change terminal color with Gogh
-    ```bash
-    bash -c "$(wget -qO- https://git.io/vQgMr)"
-    ```
-    Personally I like `Dark Pastel` (38)
+## Change terminal color palette with Gogh
+	
+```bash
+bash -c "$(wget -qO- https://git.io/vQgMr)"
+```
+Personally I like `Dark Pastel` (38)
 
+
+<br><br>
+
+## Neovim text editor
+
+
+1. Install neovim
+
+	```bash
+	sudo pacman -S neovim
+	```
+<br>
+
+2. Install vim-plug
+
+	```bash
+	sh -c 'curl -fLo "${XDG_DATA_HOME:-$HOME/.local/share}"/nvim/site/autoload/plug.vim --create-dirs https://raw.githubusercontent.com/junegunn/vim-plug/master/plug.vim'
+	```
 
 <br>
 
-- Ranger file manager
+3. Launch neovim
+
+	Ignore the errors, the'll go away once the plugins have been installed
+	```bash
+	nvim
+	```
+
+<br>
+
+4. Install the plugins
+	> :PlugInstall
+
+<br>
+
+5. Restart neovim
+
+<br><br>
+
+
+## Ranger file manager
+1. Install ranger and ueberzug (for images preview)
 	```bash
 	sudo pacman -S ranger ueberzug
 	```
+<br>
+
+2. Generate config files
 	```bash
 	ranger --copy-config=all
 	```
+<br>
+
+3. Install devicons
 	```bash
 	git clone https://github.com/alexanderjeurissen/ranger_devicons ~/.config/ranger/plugins/ranger_devicons
-	echo "default_linemode devicons" >> $HOME/.config/ranger/rc.conf
+	echo "" >> $HOME/.config/ranger/rc.conf
 	```
 	Edit `~/.config/ranger/rc.conf` and change settings to
 	> set vcs_aware true <br>
 	> set preview_images true <br>
 	> set preview_images_method ueberzug <br>
-	> set draw_borders both
+	> set draw_borders both <br>
+	> default_linemode devicons
 
-<br>
+<br><br>
 
-- htop resource monitor
-	```bash
-	sudo pacman -S htop
-	```
+## htop resource monitor
+
+```bash
+sudo pacman -S htop
+```
+
+You can customize columns by pressing `[SHIFT]` + `[S]`
