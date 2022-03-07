@@ -1,3 +1,7 @@
+🚧 THE WIKI WILL SOON BE UPDATED FOR UPDATE 2.6.0 🚧
+
+🚧 IT CURRENTLY IS VERY OUTDATED!!! 🚧
+
 Welcome to simonvic dotfiles wiki!
 
 ***The WIKI is still in the making and not 100% accurate***
