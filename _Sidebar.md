@@ -1,1 +1,0 @@
-[Installation](https://github.com/simonvic/dotfiles/wiki/Installation)
