@@ -317,9 +317,9 @@ Personally I love [ly](https://github.com/fairyglade/ly); other alternatives can
 
 <br><br><br><br>
 
-# Suggestions
+# SUGGESTIONS
 
-### Change terminal color palette with Gogh
+## Change terminal color palette with Gogh
 	
 ```bash
 bash -c "$(wget -qO- https://git.io/vQgMr)"
@@ -329,7 +329,7 @@ Personally I like `Dark Pastel` (38)
 
 <br><br>
 
-### Neovim text editor
+## Neovim text editor
 
 
 1. Install neovim
@@ -366,7 +366,7 @@ Personally I like `Dark Pastel` (38)
 <br><br>
 
 
-### Ranger file manager
+## Ranger file manager
 1. Install ranger and ueberzug (for images preview)
 	```bash
 	sudo pacman -S ranger ueberzug
@@ -393,7 +393,7 @@ Personally I like `Dark Pastel` (38)
 
 <br><br>
 
-### htop resource monitor
+## htop resource monitor
 
 ```bash
 sudo pacman -S htop
