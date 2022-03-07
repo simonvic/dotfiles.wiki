@@ -1,4 +1,4 @@
-# - PREAMBLE
+# PREAMBLE
 
 This guide will assume that you have a bare system; it's likely that you already have the needed software already installed. Some commands and some steps are shown for a ArchLinux system, but all my dotfiles should work on other systems too.
 
