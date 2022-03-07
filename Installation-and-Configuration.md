@@ -314,7 +314,7 @@ Personally I love [ly](https://github.com/fairyglade/ly); other alternatives can
 
 <br><br><br><br>
 
-## Suggestions
+# Suggestions
 
 - Ranger file manager
 	```bash
