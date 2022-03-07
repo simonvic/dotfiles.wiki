@@ -1,3 +1,9 @@
+# 🚧 THE WIKI WILL SOON BE UPDATED FOR UPDATE 2.6.0 🚧
+
+### In the meanwhile you can [read the changelog](https://github.com/simonvic/dotfiles/releases/tag/v2.6.0)
+
+### 🚧 IT CURRENTLY IS VERY OUTDATED!!! 🚧
+
 # Requirements
 In order to have the full experience you will have to install all of the packages below.
 Using your favorite package manager (i.e. ArchLinux pacman) do the following:
