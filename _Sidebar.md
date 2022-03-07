@@ -1,4 +1,1 @@
-test
-something
-# lol
-## that's cool
+[Installation](https://github.com/simonvic/dotfiles/wiki/Installation)
