@@ -235,7 +235,7 @@ If the output is different, check if there are any other rules taking precedence
 2. Install [vimix-gtk-theme](https://vinceliuice.github.io/theme-vimix.html)
 	```bash
 	git clone https://aur.archlinux.org/vimix-gtk-themes.git
-	cd vimix-gtk-theme
+	cd vimix-gtk-themes
 	makepkg -si
 	```
 <br>
