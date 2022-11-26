@@ -335,7 +335,7 @@ Personally I like `Dark Pastel` (38)
 1. Install neovim
 
 	```bash
-	sudo pacman -S neovim
+	sudo pacman -S neovim ripgrep fd gcc wget
 	```
 <br>
 
