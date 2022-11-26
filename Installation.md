@@ -18,25 +18,25 @@ This guide will assume that you have a bare system; it's likely that you already
 1. Clone the dotfiles
 	
 	```bash
-	git clone --bare https://github.com/simonvic/dotfiles.git $HOME/.dotfiles
+	git clone --bare https://github.com/simonvic/dotfiles.git ${XDG_DATA_HOME:-$HOME/.local/share}/.dotfiles
 	```
 <br>
 
 2. Checkout the content
 
 	```bash
-	git --git-dir=$HOME/.dotfiles/ --work-tree=$HOME checkout
+	git --git-dir=${XDG_DATA_HOME:-$HOME/.local/share}/.dotfiles/ --work-tree=$HOME checkout
 	```
 	> Optionally you can checkout the `dev` branch to have the latest changes
 	>	```bash
-	>	git --git-dir=$HOME/.dotfiles/ --work-tree=$HOME checkout dev
+	>	git --git-dir=${XDG_DATA_HOME:-$HOME/.local/share}/.dotfiles/ --work-tree=$HOME checkout dev
 	>	```
 <br>
 
 3. Hide the untracked files
 	
 	```bash
-	git --git-dir=$HOME/.dotfiles/ --work-tree=$HOME config --local status.showUntrackedFiles no
+	git --git-dir=${XDG_DATA_HOME:-$HOME/.local/share}/.dotfiles/ --work-tree=$HOME config --local status.showUntrackedFiles no
 	```
 
 	> Optionally you can set to ignore the .dotfiles folder to avoid recursion
